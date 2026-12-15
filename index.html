@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="hi"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>My Links</title>
+<title>NEXORA STORE</title>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -38,7 +38,7 @@ nav button:active{transform:scale(.82)}
 <div id="toast" role="status">Ye link abhi add nahi hua</div>
 <script>
 // ===== Yahan apna naam aur links dalein =====
-const NAME = "My Links";
+const NAME = "NEXORA STORE";
 const INSTA = "https://www.instagram.com/c4rder.vx";      
 const TELEGRAM = "https://t.me/teamsupport2617";
 const WEBSITE = "https://redeem.codeshopping.workers.dev/";
@@ -51,7 +51,7 @@ Website:svg('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c6 6 6 12 0 18
 const $=id=>document.getElementById(id);
 $('nm').textContent=NAME;
 let t;const toast=()=>{$('toast').className='on';clearTimeout(t);t=setTimeout(()=>$('toast').className='',1800)};
-[['Instagram',INSTA,'Follow karein'],['Telegram',TELEGRAM,'Message karein'],['Website',WEBSITE,'Visit karein']].forEach(([n,u,s])=>{
+[['Instagram',INSTA,'Follow and DM for carding'],['Telegram',TELEGRAM,'support ke liye Message karein'],['Website',WEBSITE,'Visit karein']].forEach(([n,u,s])=>{
  const a=document.createElement('a');a.className='card';a.id=n;a.innerHTML=I[n]+`<span><b>${n}</b><small>${s}</small></span>`;
  if(u){a.href=u;a.target='_blank';a.rel='noopener'}else{a.href='#';a.onclick=e=>{e.preventDefault();toast()}}
  $('list').append(a)});
